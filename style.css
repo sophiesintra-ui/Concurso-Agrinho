@@ -1,0 +1,135 @@
+/* Configurações Globais - Tema Claro Base */
+:root {
+    --bg-color: #f4f9f4;
+    --text-color: #1e351e;
+    --primary-color: #2e7d32;
+    --secondary-color: #a5d6a7;
+    --card-bg: #ffffff;
+    --border-color: #c8e6c9;
+    --font-size-base: 16px;
+}
+
+/* Tema Escuro */
+[data-theme="dark"] {
+    --bg-color: #121b12;
+    --text-color: #e8f5e9;
+    --primary-color: #81c784;
+    --secondary-color: #2e7d32;
+    --card-bg: #1b2e1b;
+    --border-color: #388e3c;
+}
+
+body {
+    font-family: "Comic Sans MS", "Chalkboard SE", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: var(--font-size-base);
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    text-align: center;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: var(--primary-color);
+}
+
+/* Acessibilidade e Botões */
+.accessibility-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+button, select {
+    font-family: "Comic Sans MS", sans-serif;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s;
+}
+
+[data-theme="dark"] button, [data-theme="dark"] select {
+    color: #121b12;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Quiz Layout */
+.quiz-card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.option-label:hover {
+    background-color: var(--secondary-color);
+}
+
+.actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#btn-submit {
+    font-size: 1.2rem;
+    padding: 15px 40px;
+}
+
+.result-box {
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-top: 20px;
+    color: var(--primary-color);
+}
+
+/* Janela de Libras Fake */
+#libras-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffd54f;
+    color: #000;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hidden {
+    display: none !important;
+}
