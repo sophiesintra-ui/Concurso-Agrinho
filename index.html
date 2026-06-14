@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="main-title">Agro Forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h1>
+        
+        <div class="accessibility-bar">
+            <button onclick="toggleTheme()" id="btn-theme">🌓 Modo Escuro</button>
+            <button onclick="changeFontSize(1)">A+</button>
+            <button onclick="changeFontSize(-1)">A-</button>
+            <button onclick="toggleAudio()" id="btn-audio">🔊 Ouvir Texto</button>
+            <button onclick="triggerLibras()">🤟 LIBRAS</button>
+            
+            <select id="lang-selector" onchange="changeLanguage(this.value)">
+                <option value="pt">Português</option>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+            </select>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <p id="intro-text">Teste seus conhecimentos sobre como a agricultura moderna pode produzir alimentos em harmonia com a preservação do planeta!</p>
+        </section>
+
+        <section id="quiz-container">
+            </section>
+
+        <div class="actions">
+            <button id="btn-submit" onclick="calculateResult()">Enviar Respostas</button>
+        </div>
+
+        <div id="result" class="result-box"></div>
+    </main>
+
+    <div id="libras-container" class="hidden">
+        <p>🤟 [Simulação: Janela de Intérprete de LIBRAS Ativa]</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
