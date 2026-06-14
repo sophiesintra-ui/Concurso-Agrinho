@@ -42,9 +42,20 @@
     </main>
 
     <div id="libras-container" class="hidden">
-        <p>🤟 [Simulação: Janela de Intérprete de LIBRAS Ativa]</p>
+        <p>🤟 [new window.VLibras.Widget('https://vlibras.gov.br/app')]</p>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js"></script><div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    // Isso inicializa o componente na tela
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
 </body>
 </html>
